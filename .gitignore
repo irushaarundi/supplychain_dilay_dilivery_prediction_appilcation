@@ -227,3 +227,6 @@ Source/
 
 # CatBoost training logs
 catboost_info/
+
+# Access tokens
+token.txt
