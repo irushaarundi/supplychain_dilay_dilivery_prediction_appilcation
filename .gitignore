@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Dataset (92 MB, contains customer details)
+Source/
+
+# CatBoost training logs
+catboost_info/
+
+# Access tokens
+token.txt
